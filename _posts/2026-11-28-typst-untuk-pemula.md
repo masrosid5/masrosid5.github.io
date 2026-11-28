@@ -1,7 +1,8 @@
 ---
-layout: home
+layout: single
 title: "Catatan Awal Menulis dengan Typst"
 date: 2026-11-28 22:10:00 +0800
+mathjax: true
 ---
 
 Ini adalah artikel uji coba pertama di GitHub Pages.
