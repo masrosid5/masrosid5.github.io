@@ -1,6 +1,6 @@
 title: Blognya Masrosid
 description: Belajar Apa Aja
-remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+remote_theme: "mmistakes/minimal-mistakes"
 markdown: kramdown
 
 defaults:
